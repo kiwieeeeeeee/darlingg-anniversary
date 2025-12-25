@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DARLINGG 💗</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Falling petals -->
+<div id="petals"></div>
+
+<!-- INTRO -->
+<section class="section intro">
+  <h1>Hey You 💕</h1>
+
+  <div class="card green">
+    <p>I wanted to do a tiny something because you mean a lot to me.</p>
+    <button onclick="scrollToSection('note')">Open This 💗</button>
+  </div>
+</section>
+
+<!-- NOTE / ENVELOPE -->
+<section id="note" class="section">
+  <h2>A Little Note 💌</h2>
+  <p class="tiny">click to open</p>
+
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="sparkles"></div>
+
+    <div class="envelope-back"></div>
+    <div class="envelope-flap"></div>
+
+    <div class="letter">
+      <p>
+        Darlingg,<br><br>
+        I might mess up sometimes, but my feelings for you are always real.
+        Thank you for being patient with me and loving me anyway.
+      </p>
+      <span class="sign">always yours 💗</span>
+    </div>
+  </div>
+
+  <button onclick="scrollToSection('songs')">Keep Going ✨</button>
+</section>
+
+<!-- CASSETTE PLAYER -->
+<section id="songs" class="section">
+  <h2>Songs That Remind Me of You 🎧</h2>
+  <p class="tiny">press play</p>
+
+  <div class="cassette-player">
+    <div class="cassette-label">
+      <h3>i think they call this love</h3>
+      <span>for you 💗</span>
+    </div>
+
+    <div class="cassette-window">
+      <div class="tape"></div>
+      <div class="tape"></div>
+    </div>
+
+    <button class="play-btn" onclick="toggleSong()">▶</button>
+  </div>
+
+  <audio id="song" src="assets/songs/love.mp3"></audio>
+
+  <button onclick="scrollToSection('cards')">Next ✨</button>
+</section>
+
+<!-- FLIP CARDS -->
+<section id="cards" class="section">
+  <h2>Little Things I Messed Up (But Care About)</h2>
+  <p class="tiny">tap to flip 💫</p>
+
+  <div class="flip-grid">
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front pink">I was dumb sometimes 🥲</div>
+        <div class="flip-back beige">But I never stopped caring.</div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front yellow">You get adorably mad 😭</div>
+        <div class="flip-back green">And I still want to hug you.</div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front blue">Coupon 🎟️</div>
+        <div class="flip-back pink">One free hug. Anytime 🫂</div>
+      </div>
+    </div>
+
+  </div>
+
+  <button onclick="scrollToSection('final')">Next ✨</button>
+</section>
+
+<!-- FINAL -->
+<section id="final" class="section">
+  <h2>One Last Thing 💗</h2>
+
+  <div class="card pink">
+    <p>
+      Darlingg,<br><br>
+      I love you loudly, weirdly, and with my whole heart.
+    </p>
+
+    <div class="stamp">
+      🐽💗<br>
+      SNIFF APPROVED<br>
+      <span>YOU SMELL DELICIOUS</span>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
